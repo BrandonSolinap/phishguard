@@ -10,7 +10,7 @@ app.use(cors());
 app.use(express.json());
 
 app.get("/", (req, res) => {
-  res.send("PhishGuard AI backend is running");
+  res.send("PhishGuard backend is running");
 });
 
 app.post("/analyze-email", (req, res) => {

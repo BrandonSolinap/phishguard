@@ -47,7 +47,7 @@ function App() {
   return (
     <div className="page">
       <div className="container">
-        <h1>PhishGuard AI</h1>
+        <h1>PhishGuard </h1>
         <p className="subtitle">
           Paste an email below to check for possible phishing indicators.
         </p>
